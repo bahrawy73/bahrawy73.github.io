@@ -71,7 +71,7 @@ nav .r{display:flex;gap:8px}.lang{min-height:44px;width:48px;border-radius:99px;
   <a class="logo" href="#top" dir="ltr">BAHR<i>.</i></a>
   <ul>
     <li><a href="#work" data-en="Work">الأعمال</a></li>
-    <li><a href="#services" data-en="What I do">اللي بعمله</a></li>
+    <li><a href="#services" data-en="My craft">فنّي</a></li>
     <li><a href="#cv" data-en="CV">السيرة الذاتية</a></li>
     <li><a href="#contact" data-en="Contact">تواصل</a></li>
   </ul>
@@ -148,6 +148,7 @@ h1 .k{background:linear-gradient(90deg,var(--teal),var(--orange));-webkit-backgr
 <style>
 .head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
 .head h2{font-weight:900;font-size:clamp(40px,5vw,72px);line-height:1.35;margin:.3em 0 0}
+.head h2 .grad{display:inline-block;padding:.12em .08em .1em 0}
 html[dir=ltr] .head h2{line-height:1.1;margin-top:8px}
 .filters{display:flex;flex-wrap:wrap;gap:8px}
 .filters button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--glass);color:#cbd6d5;font:600 15px var(--ar);cursor:pointer;transition:.25s}
@@ -226,7 +227,7 @@ html[dir=rtl] .head .kick{text-align:right}html[dir=rtl] .txt .tag{text-align:ri
 @media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.svc{grid-template-columns:1fr}.card{min-height:220px}}
 </style>
 <section id="services" class="band"><div class="wrap">
-  <div class="head rv"><div><div class="kick" dir="ltr">WHAT I DO</div><h2 data-en-html="What <span class='grad'>I do</span>">اللي <span class="grad">بعمله</span></h2></div></div>
+  <div class="head rv"><div><div class="kick" dir="ltr">MY CRAFT</div><h2 data-en-html="My <span class='grad'>craft</span>"><span class="grad">فنّي</span></h2></div></div>
   <div class="svc">
     <div class="card rv" style="--c:var(--orange)"><video class="bgv" data-src="m/p19.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="n">01</span><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><h3 data-en="Videography">تصوير</h3><p data-en="Commercials, events, interviews and podcasts — shot like cinema.">إعلانات وإيفنتات ولقاءات وبودكاست — بتتصوّر كأنها سينما.</p><div class="inc"><span data-en="Commercials">إعلانات</span><span data-en="Podcasts">بودكاست</span><span data-en="Events">إيفنتات</span><span data-en="Interviews">لقاءات</span><span data-en="4K · 120FPS">4K · 120FPS</span></div></div>
     <div class="card rv" style="--c:var(--teal)"><video class="bgv" data-src="m/p08.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="n">02</span><svg viewBox="0 0 24 24"><path d="M6 3v18M18 3v18M6 8h12M6 16h12"/><circle cx="12" cy="12" r="1.6"/></svg><h3 data-en="Editing">مونتاج</h3><p data-en="Pacing, cuts, sound and colour — raw footage into a story.">إيقاع وقطعات وصوت وألوان — بحوّل الخام لحكاية.</p><div class="inc"><span data-en="Teasers">تشويقات</span><span data-en="Ads">إعلانات</span><span data-en="Reels">ريلز</span><span data-en="Colour">تلوين</span><span data-en="Sound">صوت</span></div></div>
