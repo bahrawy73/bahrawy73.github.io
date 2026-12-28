@@ -93,16 +93,17 @@ h1 .k{background:linear-gradient(90deg,var(--teal),var(--orange));-webkit-backgr
 .tag{font:800 clamp(15px,1.6vw,20px) var(--en);letter-spacing:.04em;color:var(--mute);margin-top:12px;white-space:nowrap}.tag s{color:var(--orange);text-decoration-thickness:3px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .stage{position:relative;height:min(80svh,740px);display:grid;place-items:end center}
-.sun{position:absolute;width:min(78%,520px);aspect-ratio:1;border-radius:50%;top:6%;background:conic-gradient(from 200deg,var(--teal),#0b3b46 30%,var(--orange) 60%,#ffb36b 75%,var(--teal));animation:spin 24s linear infinite;box-shadow:0 0 120px 20px rgba(255,122,47,.35),0 0 160px 40px rgba(25,211,197,.18)}
+.sun{position:absolute;width:min(78%,520px);aspect-ratio:1;border-radius:50%;top:6%;background:conic-gradient(from 200deg,var(--teal),#0b3b46 30%,var(--orange) 60%,#ffb36b 75%,var(--teal));animation:spin 24s linear infinite}
+.stage::before{content:"";position:absolute;width:min(110%,740px);aspect-ratio:1;top:-7%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,47,.26) 55%,rgba(200,140,80,.17) 70%,rgba(25,211,197,.07) 86%,rgba(25,211,197,0));pointer-events:none}
 .sun::after{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 50% 40%,#1a2226,#05080a 70%)}
 .ring{position:absolute;width:min(95%,640px);aspect-ratio:1;top:-2%;border-radius:50%;border:1px dashed rgba(255,255,255,.14);animation:spin 60s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
-.me{position:relative;height:96%;max-width:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(-24px 0 40px rgba(25,211,197,.25)) drop-shadow(24px 0 40px rgba(255,122,47,.3)) contrast(1.05);transition:transform .2s;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+.me{position:relative;height:96%;max-width:100%;object-fit:contain;object-position:bottom;transition:transform .2s}
 .chip{position:absolute;padding:12px 16px;border-radius:18px;background:rgba(14,22,25,.6);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 50px -20px #000;animation:float 6s ease-in-out infinite;white-space:nowrap}
 .chip b{display:block;font:900 30px/1.1 Fatimah,sans-serif;direction:ltr;text-align:start}.chip span{font-size:13px;color:var(--mute)}
 .chip.o b{color:var(--orange)}.chip.t b{color:var(--teal)}
 @keyframes float{50%{transform:translateY(-14px)}}
-.rec{position:absolute;top:12%;inset-inline-start:6%;font:500 12px "JetBrains Mono";color:#ff5a5a;display:flex;gap:8px;align-items:center}.rec i{width:9px;height:9px;border-radius:50%;background:#ff3b3b;animation:blink 1s steps(2) infinite}
+.rec{position:absolute;top:6%;inset-inline-start:6%;font:500 12px "JetBrains Mono";color:#ff5a5a;display:flex;gap:8px;align-items:center}.rec i{width:9px;height:9px;border-radius:50%;background:#ff3b3b;animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
 @media(max-width:900px){#top{grid-template-columns:1fr;text-align:center}.cta,.eyebrow{justify-content:center}.who{margin-inline:auto}.stage{height:68svh}}
 @media(max-width:600px){.chip{padding:9px 12px}.chip b{font-size:23px}.chip span{font-size:12px}}
@@ -119,7 +120,7 @@ h1 .k{background:linear-gradient(90deg,var(--teal),var(--orange));-webkit-backgr
   <div class="stage" id="stage">
     <div class="ring"></div><div class="sun"></div>
     <div class="rec" dir="ltr"><i></i>REC ● 4K · 120FPS</div>
-    <img class="me" id="me" src="bahr.webp" alt="محمد البحراوي">
+    <img class="me" id="me" src="bahr-cut.webp" alt="محمد البحراوي">
     <div class="chip o" style="top:16%;inset-inline-end:2%"><b data-count="7">0</b><span data-en="Years behind the camera">سنين ورا الكاميرا</span></div>
     <div class="chip t" style="top:45%;inset-inline-start:0;animation-delay:-2s"><b data-count="50">0</b><span data-en="Works in this reel">شغلانة في الموقع</span></div>
     <div class="chip o" style="top:45%;inset-inline-end:0;animation-delay:-5s"><b data-count="200">0</b><span data-en="Podcast episodes">حلقة بودكاست</span></div>
